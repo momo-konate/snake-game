@@ -1,0 +1,7 @@
+{
+    "momo": 3,
+    "dudu": 12,
+    "lassi": 9,
+    "mohamed": 30,
+    "gil": 1
+}
