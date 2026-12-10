@@ -10,6 +10,7 @@ Jeu du serpent développé en Python avec le module `turtle`.
 - Détection des collisions (bords de l'écran et corps du serpent)
 - Écran « GAME OVER » puis redémarrage automatique
 - Affichage du score en direct et enregistrement via `Scoreboard`
+- Affichage dernier meilleur score stocké dans data.txt
 
 ## Prérequis
 
