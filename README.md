@@ -58,4 +58,4 @@ Au démarrage, entre ton nom dans la fenêtre qui s'affiche.
 
 ## Auteur
 
-Projet réalisé par MOMO dans le cadre de sa formation.
+Projet réalisé par Mohamed konate dans le cadre de ma formation.
